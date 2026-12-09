@@ -1,0 +1,51 @@
+
+name: Build Abu AI APK
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Prepare project
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y unzip
+          if [ -f gradlew ]; then
+            echo "PROJECT_DIR=." >> $GITHUB_ENV
+          else
+            mkdir -p extracted
+            unzip -q Abu-AI-Android-Project.zip -d extracted
+            WRAPPER=$(find extracted -type f -name gradlew | head -n 1)
+            if [ -z "$WRAPPER" ]; then
+              echo "Gradle wrapper not found"
+              exit 1
+            fi
+            echo "PROJECT_DIR=$(dirname "$WRAPPER")" >> $GITHUB_ENV
+          fi
+
+      - name: Build APK
+        run: |
+          cd "$PROJECT_DIR"
+          chmod +x gradlew
+          ./gradlew --no-daemon assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Abu-AI-APK
+          path: '**/build/outputs/apk/debug/*.apk'
+          if-no-files-found: error

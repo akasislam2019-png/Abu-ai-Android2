@@ -1,0 +1,4 @@
+# Copy this file to admob.properties (gitignored) and enter your real Google AdMob IDs
+# before building a production Release APK or Play Store App Bundle (AAB).
+# Leave blank to keep AdMob safely disabled.
+ADMOB_APP_ID=

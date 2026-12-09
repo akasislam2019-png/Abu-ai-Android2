@@ -20,32 +20,25 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Prepare project
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y unzip
-          if [ -f gradlew ]; then
-            echo "PROJECT_DIR=." >> $GITHUB_ENV
-          else
-            mkdir -p extracted
-            unzip -q Abu-AI-Android-Project.zip -d extracted
-            WRAPPER=$(find extracted -type f -name gradlew | head -n 1)
-            if [ -z "$WRAPPER" ]; then
-              echo "Gradle wrapper not found"
-              exit 1
-            fi
-            echo "PROJECT_DIR=$(dirname "$WRAPPER")" >> $GITHUB_ENV
-          fi
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
 
-      - name: Build APK
+      - name: Extract Abu AI Project
+        run: |
+          unzip -q Abu-AI-Android-Project.zip -d extracted
+          PROJECT_DIR=$(find extracted -type f -name settings.gradle.kts | head -n 1 | xargs dirname)
+          echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
+
+      - name: Build Debug APK
         run: |
           cd "$PROJECT_DIR"
-          chmod +x gradlew
-          ./gradlew --no-daemon assembleDebug
+          gradle assembleDebug --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Abu-AI-APK
-          path: '**/build/outputs/apk/debug/*.apk'
+          path: extracted/**/app/build/outputs/apk/debug/*.apk
           if-no-files-found: error

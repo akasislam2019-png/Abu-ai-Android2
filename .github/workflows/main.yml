@@ -27,7 +27,7 @@ jobs:
 
       - name: Extract Abu AI Project
         run: |
-          unzip -q Abu-AI-Android-Project.zip -d extracted
+          unzip -q Abu-AI-Android-Project-FIXED.zip -d extracted
           PROJECT_DIR=$(find extracted -type f -name settings.gradle.kts | head -n 1 | xargs dirname)
           echo "PROJECT_DIR=$PROJECT_DIR" >> $GITHUB_ENV
 

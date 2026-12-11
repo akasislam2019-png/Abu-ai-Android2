@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "399265753229",
+    "firebase_url": "https://abu-ai-admin-default-rtdb.firebaseio.com",
+    "project_id": "abu-ai-admin",
+    "storage_bucket": "abu-ai-admin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399265753229:android:4e8ed71c0861c87188dac4",
+        "android_client_info": {
+          "package_name": "COM.ABU.AI"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOu5vb7TwVmFj2mJjhsCZ4UuTpMqUPtuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399265753229:android:857f672e6f5b784688dac4",
+        "android_client_info": {
+          "package_name": "com.abuai.admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOu5vb7TwVmFj2mJjhsCZ4UuTpMqUPtuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399265753229:android:d5958e235b3a7ee888dac4",
+        "android_client_info": {
+          "package_name": "com.abuai.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOu5vb7TwVmFj2mJjhsCZ4UuTpMqUPtuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399265753229-9slam7ou5q4d4ogk7me4477v17i1db6t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

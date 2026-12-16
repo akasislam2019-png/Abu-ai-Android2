@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="abu_bg_dark">#090512</color>
+    <color name="abu_surface_dark">#130C24</color>
+    <color name="abu_purple_primary">#9333EA</color>
+    <color name="abu_purple_soft">#C084FC</color>
+    <color name="abu_text_primary">#F3EEFF</color>
+    <color name="abu_text_muted">#B8A8D8</color>
+</resources>

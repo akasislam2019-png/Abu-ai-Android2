@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AbuAI" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/abu_purple_primary</item>
+        <item name="colorSurface">@color/abu_surface_dark</item>
+        <item name="android:windowBackground">@color/abu_bg_dark</item>
+        <item name="android:statusBarColor">@color/abu_bg_dark</item>
+        <item name="android:navigationBarColor">@color/abu_bg_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.AbuAI.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/abu_bg_dark</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/abu_ai_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.AbuAI</item>
+    </style>
+</resources>

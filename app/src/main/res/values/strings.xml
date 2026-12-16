@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Abu AI</string>
+    <string name="app_tagline">Smart AI for Everyone</string>
+    <string name="splash_logo_desc">Abu AI Logo</string>
+    <string name="loading_message">Loading Abu AI...</string>
+    <string name="offline_title">No Internet Connection</string>
+    <string name="offline_subtitle">Abu AI needs an internet connection to reach AI models and sync your account.</string>
+    <string name="retry_button">Retry Connection</string>
+    <string name="open_offline_fallback">Open Local Mode</string>
+</resources>
